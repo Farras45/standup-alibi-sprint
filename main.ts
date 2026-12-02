@@ -6,6 +6,8 @@
 import { mkdirSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// Entry line, three beats: scene (treadmill desk) -> escalation
+// (full sprint at 9 a.m.) -> punch (legs outlasted the meeting).
 const LINE =
   "I took standup on the treadmill desk, hit a full sprint at 9 a.m., and my legs outlasted the meeting.";
 
